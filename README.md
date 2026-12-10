@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Upwork](https://img.shields.io/badge/Upwork-Verified%20Contractor-0F172A?style=flat-square&logo=upwork&logoColor=14A800&labelColor=090D16)](https://www.upwork.com)
+[![Upwork](https://img.shields.io/badge/Upwork-Hire%20Me-0F172A?style=flat-square&logo=upwork&logoColor=14A800&labelColor=090D16)](https://www.upwork.com/freelancers/~0196d34e29b0c6856f)
 &nbsp;
 [![Email](https://img.shields.io/badge/Inquiries-betovittoria%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=38BDF8&labelColor=090D16)](mailto:betovittoria@gmail.com)
 &nbsp;
@@ -73,5 +73,5 @@ SOLID Principles  ·  Spec-Driven Development (SDD)  ·  Atomic Design  ·  Perf
 Available for selective client contracts, frontend architecture modernization, and high-conversion web builds.
 
 * **Inquiries:** [betovittoria@gmail.com](mailto:betovittoria@gmail.com)
-* **Contracting:** Direct contracts & Upwork engagements
+* **Contracting:** Direct contracts & [Upwork engagements ↗](https://www.upwork.com/freelancers/~0196d34e29b0c6856f)
 * **Timezone:** Remote · Worldwide (UTC-5)
